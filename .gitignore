@@ -1,0 +1,29 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large datasets
+data/raw/
+data/processed/
+
+# Model checkpoints
+models/
+
+# Secrets and environment settings
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local backup scripts
+*_backup.py
+
+# Local backup scripts
+*_backup.py
